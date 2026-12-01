@@ -4,7 +4,7 @@ from pathlib import Path
 
 import plotly.graph_objects as go
 from lieb import lieb3d_lattice
-from pyrochlore import kagome3d_lattice
+from kagome import kagome3d_lattice
 
 
 def model_traces(positions, edges, color):
@@ -28,7 +28,7 @@ def model_traces(positions, edges, color):
 
 def build_viewer():
     models = [
-        ("Pyrochlore", kagome3d_lattice(), "#b25330", "Corner-sharing tetrahedra"),
+        ("3D Kagome", kagome3d_lattice(), "#b25330", "Corner-sharing tetrahedra"),
         ("3D Lieb", lieb3d_lattice(), "#217781", "Edge-centered cubic lattice"),
     ]
     fig = go.Figure()
