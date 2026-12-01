@@ -1,4 +1,4 @@
-##Research motivation
+## Research motivation
 
 I became interested in singlet fission while learning about Professor Dr. Brian Rolczynski’s research at the University of Nevada, Reno. In the group’s paper, Topological Control of Singlet Fission(https://doi.org/10.1063/5.0339622), one result stood out to me. Their calculations predicted enhanced singlet-fission efficiency for the Kagome lattice and linked that result, in part, to how its sites are connected. That made me curious about how those connections change when a network extends from two dimensions into three. 
 
