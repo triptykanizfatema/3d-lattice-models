@@ -1,4 +1,4 @@
-While reading the Rolczynski group’s paper Topological Control of Singlet Fission, I became curious about how the connections between neighboring sites would change in three dimensions. That question motivated me to learn Python and build interactive 3D models of the Kagome and Lieb lattices. The generator lets me rotate each structure and compare how the sites connect. Read the paper.
+While reading the Rolczynski group’s paper Topological Control of Singlet Fission, I became curious about how the connections between neighboring sites would change in three dimensions. That question motivated me to learn Python and build interactive 3D models of the Kagome and Lieb lattices. The generator lets me rotate each structure and compare how the sites connect. Read the paper(https://doi.org/10.1063/5.0339622).
 # 3D lattice models
 
 Interactive geometric models of a 3D Kagome analogue built from corner-sharing tetrahedra and a three-dimensional Lieb lattice. Each Python generator builds Cartesian coordinates and a list of nearest-neighbor bonds for a finite cluster with open boundaries.
